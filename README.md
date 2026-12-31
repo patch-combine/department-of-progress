@@ -8,11 +8,11 @@ https://patchcombine.com
 
 ## What is here
 
-| File                         | What                                                         |
-| ---------------------------- | ------------------------------------------------------------ |
-| `firmware/dop-<version>.bin` | One file per released version                                |
-| `manifest.json`              | The list of all versions, with size and SHA-256 of each file |
-| `CHANGELOG.md`               | What changed in each version                                 |
+| File                                            | What                                                         |
+| ----------------------------------------------- | ------------------------------------------------------------ |
+| `firmware/department-of-progress-<version>.bin` | One file per released version                                |
+| `manifest.json`                                 | The list of all versions, with size and SHA-256 of each file |
+| `CHANGELOG.md`                                  | What changed in each version                                 |
 
 ## Versions
 
@@ -41,7 +41,7 @@ You need a USB-C data cable and `dfu-util` (macOS: `brew install dfu-util`; Linu
 5. Load the firmware, with the name of your file:
 
    ```
-   dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D dop-0.1.0.bin
+   dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D department-of-progress-0.1.0.bin
    ```
 
    It ends with "File downloaded successfully".
@@ -67,5 +67,5 @@ It's a little trickier on Windows. `dfu-util` must be downloaded manually and yo
 
    ```
    dfu-util.exe -l
-   dfu-util.exe -d 0483:df11 -a 0 -s 0x08000000 -D dop-0.1.0.bin
+   dfu-util.exe -d 0483:df11 -a 0 -s 0x08000000 -D department-of-progress-0.1.0.bin
    ```
